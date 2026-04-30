@@ -3,7 +3,7 @@ ARG BASE_IMAGE=ghcr.io/fairmat-nfdi/nomad-north-jupyter
 ARG PLUGIN_NAME=nomad_tools_pymagnetos
 
 FROM ${BASE_IMAGE}:${IMAGE_TAG} AS base
-RUN pip install pymagnetos>=0.7.9.1
+RUN pip install pymagnetos>=0.8.0
 
 # This Dockerfile intentionally only selects a NORTH base image.
 #
